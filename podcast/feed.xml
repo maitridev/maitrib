@@ -18,7 +18,16 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>5495aced-2629-5f5e-be77-02fe1a732da8</podcast:guid>
     <podcast:locked owner="hello@maitrib.ca">yes</podcast:locked>
-    <lastBuildDate>Sun, 27 Sep 2026 08:36:36 GMT</lastBuildDate>
-
+    <lastBuildDate>Sun, 27 Sep 2026 11:09:12 GMT</lastBuildDate>
+    <item>
+      <title>Who MaitriB is, and what's coming</title>
+      <description>A short hello. Who I am, why I'm doing this, and what's coming: pizza, the Jays, and the people making Toronto better.</description>
+      <itunes:episodeType>trailer</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>141</itunes:duration>
+      <enclosure url="https://maitrib.com/podcast/audio/2026-09-27-maitrib-000-trailer.mp3" length="2268060" type="audio/mpeg"/>
+      <guid isPermaLink="false">maitrib-000-trailer</guid>
+      <pubDate>Sun, 27 Sep 2026 11:09:04 GMT</pubDate>
+    </item>
   </channel>
 </rss>
