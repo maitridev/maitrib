@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>MaitriB</title>
+    <link>https://maitrib.com/</link>
+    <atom:link href="https://maitrib.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-ca</language>
+    <copyright>© 2026 MaitriB</copyright>
+    <description>Just a guy trying to stay sober, one day at a time, and have fun eating pizza. MaitriB is about the city I grew up in and the people making it better: the pizza, the Jays, the neighbourhoods, and the friends I meet along the way. Honest, unpolished, one slice at a time.</description>
+    <itunes:summary>Just a guy trying to stay sober, one day at a time, and have fun eating pizza. MaitriB is about the city I grew up in and the people making it better: the pizza, the Jays, the neighbourhoods, and the friends I meet along the way. Honest, unpolished, one slice at a time.</itunes:summary>
+    <itunes:author>MaitriB</itunes:author>
+    <itunes:owner><itunes:name>MaitriB</itunes:name><itunes:email>hello@maitrib.ca</itunes:email></itunes:owner>
+    <itunes:image href="https://maitrib.com/podcast/cover.jpg"/>
+    <image><url>https://maitrib.com/podcast/cover.jpg</url><title>MaitriB</title><link>https://maitrib.com/</link></image>
+    <itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
+    <itunes:category text="Arts"><itunes:category text="Food"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <podcast:guid>5495aced-2629-5f5e-be77-02fe1a732da8</podcast:guid>
+    <podcast:locked owner="hello@maitrib.ca">yes</podcast:locked>
+    <lastBuildDate>Sun, 27 Sep 2026 08:36:36 GMT</lastBuildDate>
+
+  </channel>
+</rss>
